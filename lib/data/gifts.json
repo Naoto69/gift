@@ -1,0 +1,6467 @@
+[
+  {
+    "id": "gift_001",
+    "name": "セレクト 焼き菓子アソート",
+    "description": "配りやすく見栄えもよい定番のお菓子ギフトです。",
+    "priceMin": 1800,
+    "priceMax": 3200,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "food"
+    ],
+    "tags": [
+      "無難",
+      "手土産向け",
+      "消耗品",
+      "実用的"
+    ],
+    "riskTags": [
+      "food_ng",
+      "sweets_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "local_sweets",
+      "gourmet_share",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "予算に収まりやすく、渡したその場で楽しんでもらいやすいお菓子ギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "甘いものを控えている相手には別カテゴリを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_001",
+    "enabled": true
+  },
+  {
+    "id": "gift_002",
+    "name": "プレミアム 焼き菓子アソート",
+    "description": "配りやすく見栄えもよい定番のお菓子ギフトです。",
+    "priceMin": 2500,
+    "priceMax": 3900,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "food"
+    ],
+    "tags": [
+      "無難",
+      "手土産向け",
+      "消耗品",
+      "特別感"
+    ],
+    "riskTags": [
+      "food_ng",
+      "sweets_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "local_sweets",
+      "gourmet_share",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "予算に収まりやすく、渡したその場で楽しんでもらいやすいお菓子ギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "甘いものを控えている相手には別カテゴリを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_002",
+    "enabled": true
+  },
+  {
+    "id": "gift_003",
+    "name": "シーズナル 焼き菓子アソート",
+    "description": "配りやすく見栄えもよい定番のお菓子ギフトです。",
+    "priceMin": 2200,
+    "priceMax": 3600,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "food"
+    ],
+    "tags": [
+      "無難",
+      "手土産向け",
+      "消耗品",
+      "季節感"
+    ],
+    "riskTags": [
+      "food_ng",
+      "sweets_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "local_sweets",
+      "gourmet_share",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "予算に収まりやすく、渡したその場で楽しんでもらいやすいお菓子ギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "甘いものを控えている相手には別カテゴリを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_003",
+    "enabled": true
+  },
+  {
+    "id": "gift_004",
+    "name": "デイリー 焼き菓子アソート",
+    "description": "配りやすく見栄えもよい定番のお菓子ギフトです。",
+    "priceMin": 1500,
+    "priceMax": 2900,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "food"
+    ],
+    "tags": [
+      "無難",
+      "手土産向け",
+      "消耗品",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "food_ng",
+      "sweets_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "local_sweets",
+      "gourmet_share",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "予算に収まりやすく、渡したその場で楽しんでもらいやすいお菓子ギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "甘いものを控えている相手には別カテゴリを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_004",
+    "enabled": true
+  },
+  {
+    "id": "gift_005",
+    "name": "セレクト クッキー缶",
+    "description": "配りやすく見栄えもよい定番のお菓子ギフトです。",
+    "priceMin": 1800,
+    "priceMax": 3200,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "food"
+    ],
+    "tags": [
+      "無難",
+      "手土産向け",
+      "消耗品",
+      "実用的"
+    ],
+    "riskTags": [
+      "food_ng",
+      "sweets_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "local_sweets",
+      "gourmet_share",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "予算に収まりやすく、渡したその場で楽しんでもらいやすいお菓子ギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "甘いものを控えている相手には別カテゴリを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_005",
+    "enabled": true
+  },
+  {
+    "id": "gift_006",
+    "name": "プレミアム クッキー缶",
+    "description": "配りやすく見栄えもよい定番のお菓子ギフトです。",
+    "priceMin": 2500,
+    "priceMax": 3900,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "food"
+    ],
+    "tags": [
+      "無難",
+      "手土産向け",
+      "消耗品",
+      "特別感"
+    ],
+    "riskTags": [
+      "food_ng",
+      "sweets_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "local_sweets",
+      "gourmet_share",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "予算に収まりやすく、渡したその場で楽しんでもらいやすいお菓子ギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "甘いものを控えている相手には別カテゴリを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_006",
+    "enabled": true
+  },
+  {
+    "id": "gift_007",
+    "name": "シーズナル クッキー缶",
+    "description": "配りやすく見栄えもよい定番のお菓子ギフトです。",
+    "priceMin": 2200,
+    "priceMax": 3600,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "food"
+    ],
+    "tags": [
+      "無難",
+      "手土産向け",
+      "消耗品",
+      "季節感"
+    ],
+    "riskTags": [
+      "food_ng",
+      "sweets_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "local_sweets",
+      "gourmet_share",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "予算に収まりやすく、渡したその場で楽しんでもらいやすいお菓子ギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "甘いものを控えている相手には別カテゴリを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_007",
+    "enabled": true
+  },
+  {
+    "id": "gift_008",
+    "name": "デイリー クッキー缶",
+    "description": "配りやすく見栄えもよい定番のお菓子ギフトです。",
+    "priceMin": 1500,
+    "priceMax": 2900,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "food"
+    ],
+    "tags": [
+      "無難",
+      "手土産向け",
+      "消耗品",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "food_ng",
+      "sweets_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "local_sweets",
+      "gourmet_share",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "予算に収まりやすく、渡したその場で楽しんでもらいやすいお菓子ギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "甘いものを控えている相手には別カテゴリを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_008",
+    "enabled": true
+  },
+  {
+    "id": "gift_009",
+    "name": "セレクト ショコラギフト",
+    "description": "配りやすく見栄えもよい定番のお菓子ギフトです。",
+    "priceMin": 1800,
+    "priceMax": 3200,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "food"
+    ],
+    "tags": [
+      "無難",
+      "手土産向け",
+      "消耗品",
+      "実用的"
+    ],
+    "riskTags": [
+      "food_ng",
+      "sweets_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "local_sweets",
+      "gourmet_share",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "予算に収まりやすく、渡したその場で楽しんでもらいやすいお菓子ギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "甘いものを控えている相手には別カテゴリを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_009",
+    "enabled": true
+  },
+  {
+    "id": "gift_010",
+    "name": "プレミアム ショコラギフト",
+    "description": "配りやすく見栄えもよい定番のお菓子ギフトです。",
+    "priceMin": 2500,
+    "priceMax": 3900,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "food"
+    ],
+    "tags": [
+      "無難",
+      "手土産向け",
+      "消耗品",
+      "特別感"
+    ],
+    "riskTags": [
+      "food_ng",
+      "sweets_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "local_sweets",
+      "gourmet_share",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "予算に収まりやすく、渡したその場で楽しんでもらいやすいお菓子ギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "甘いものを控えている相手には別カテゴリを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_010",
+    "enabled": true
+  },
+  {
+    "id": "gift_011",
+    "name": "シーズナル ショコラギフト",
+    "description": "配りやすく見栄えもよい定番のお菓子ギフトです。",
+    "priceMin": 2200,
+    "priceMax": 3600,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "food"
+    ],
+    "tags": [
+      "無難",
+      "手土産向け",
+      "消耗品",
+      "季節感"
+    ],
+    "riskTags": [
+      "food_ng",
+      "sweets_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "local_sweets",
+      "gourmet_share",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "予算に収まりやすく、渡したその場で楽しんでもらいやすいお菓子ギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "甘いものを控えている相手には別カテゴリを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_011",
+    "enabled": true
+  },
+  {
+    "id": "gift_012",
+    "name": "デイリー ショコラギフト",
+    "description": "配りやすく見栄えもよい定番のお菓子ギフトです。",
+    "priceMin": 1500,
+    "priceMax": 2900,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "food"
+    ],
+    "tags": [
+      "無難",
+      "手土産向け",
+      "消耗品",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "food_ng",
+      "sweets_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "local_sweets",
+      "gourmet_share",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "予算に収まりやすく、渡したその場で楽しんでもらいやすいお菓子ギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "甘いものを控えている相手には別カテゴリを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_012",
+    "enabled": true
+  },
+  {
+    "id": "gift_013",
+    "name": "セレクト ドリップコーヒーセット",
+    "description": "家でも職場でも楽しみやすい飲み物系ギフトです。",
+    "priceMin": 2200,
+    "priceMax": 3600,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "fathers_day",
+      "mothers_day"
+    ],
+    "interests": [
+      "coffee",
+      "food",
+      "home"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "自宅時間"
+    ],
+    "riskTags": [
+      "food_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "coffee_time",
+      "gourmet_share"
+    ],
+    "reasonTemplate": "好みが大きく割れにくく、日常に取り入れやすい飲み物ギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "カフェインや塩分の好みに配慮するとさらに安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_013",
+    "enabled": true
+  },
+  {
+    "id": "gift_014",
+    "name": "プレミアム ドリップコーヒーセット",
+    "description": "家でも職場でも楽しみやすい飲み物系ギフトです。",
+    "priceMin": 2900,
+    "priceMax": 4300,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "fathers_day",
+      "mothers_day"
+    ],
+    "interests": [
+      "coffee",
+      "food",
+      "home"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "自宅時間",
+      "特別感"
+    ],
+    "riskTags": [
+      "food_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "coffee_time",
+      "gourmet_share"
+    ],
+    "reasonTemplate": "好みが大きく割れにくく、日常に取り入れやすい飲み物ギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "カフェインや塩分の好みに配慮するとさらに安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_014",
+    "enabled": true
+  },
+  {
+    "id": "gift_015",
+    "name": "シーズナル ドリップコーヒーセット",
+    "description": "家でも職場でも楽しみやすい飲み物系ギフトです。",
+    "priceMin": 2600,
+    "priceMax": 4000,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "fathers_day",
+      "mothers_day"
+    ],
+    "interests": [
+      "coffee",
+      "food",
+      "home"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "自宅時間",
+      "季節感"
+    ],
+    "riskTags": [
+      "food_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "coffee_time",
+      "gourmet_share",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "好みが大きく割れにくく、日常に取り入れやすい飲み物ギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "カフェインや塩分の好みに配慮するとさらに安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_015",
+    "enabled": true
+  },
+  {
+    "id": "gift_016",
+    "name": "デイリー ドリップコーヒーセット",
+    "description": "家でも職場でも楽しみやすい飲み物系ギフトです。",
+    "priceMin": 1900,
+    "priceMax": 3300,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "fathers_day",
+      "mothers_day"
+    ],
+    "interests": [
+      "coffee",
+      "food",
+      "home"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "自宅時間",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "food_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "coffee_time",
+      "gourmet_share"
+    ],
+    "reasonTemplate": "好みが大きく割れにくく、日常に取り入れやすい飲み物ギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "カフェインや塩分の好みに配慮するとさらに安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_016",
+    "enabled": true
+  },
+  {
+    "id": "gift_017",
+    "name": "セレクト クラフトティーセット",
+    "description": "家でも職場でも楽しみやすい飲み物系ギフトです。",
+    "priceMin": 2200,
+    "priceMax": 3600,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "fathers_day",
+      "mothers_day"
+    ],
+    "interests": [
+      "coffee",
+      "food",
+      "home"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "自宅時間"
+    ],
+    "riskTags": [
+      "food_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "coffee_time",
+      "gourmet_share"
+    ],
+    "reasonTemplate": "好みが大きく割れにくく、日常に取り入れやすい飲み物ギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "カフェインや塩分の好みに配慮するとさらに安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_017",
+    "enabled": true
+  },
+  {
+    "id": "gift_018",
+    "name": "プレミアム クラフトティーセット",
+    "description": "家でも職場でも楽しみやすい飲み物系ギフトです。",
+    "priceMin": 2900,
+    "priceMax": 4300,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "fathers_day",
+      "mothers_day"
+    ],
+    "interests": [
+      "coffee",
+      "food",
+      "home"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "自宅時間",
+      "特別感"
+    ],
+    "riskTags": [
+      "food_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "coffee_time",
+      "gourmet_share"
+    ],
+    "reasonTemplate": "好みが大きく割れにくく、日常に取り入れやすい飲み物ギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "カフェインや塩分の好みに配慮するとさらに安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_018",
+    "enabled": true
+  },
+  {
+    "id": "gift_019",
+    "name": "シーズナル クラフトティーセット",
+    "description": "家でも職場でも楽しみやすい飲み物系ギフトです。",
+    "priceMin": 2600,
+    "priceMax": 4000,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "fathers_day",
+      "mothers_day"
+    ],
+    "interests": [
+      "coffee",
+      "food",
+      "home"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "自宅時間",
+      "季節感"
+    ],
+    "riskTags": [
+      "food_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "coffee_time",
+      "gourmet_share",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "好みが大きく割れにくく、日常に取り入れやすい飲み物ギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "カフェインや塩分の好みに配慮するとさらに安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_019",
+    "enabled": true
+  },
+  {
+    "id": "gift_020",
+    "name": "デイリー クラフトティーセット",
+    "description": "家でも職場でも楽しみやすい飲み物系ギフトです。",
+    "priceMin": 1900,
+    "priceMax": 3300,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "fathers_day",
+      "mothers_day"
+    ],
+    "interests": [
+      "coffee",
+      "food",
+      "home"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "自宅時間",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "food_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "coffee_time",
+      "gourmet_share"
+    ],
+    "reasonTemplate": "好みが大きく割れにくく、日常に取り入れやすい飲み物ギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "カフェインや塩分の好みに配慮するとさらに安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_020",
+    "enabled": true
+  },
+  {
+    "id": "gift_021",
+    "name": "セレクト スープギフト",
+    "description": "家でも職場でも楽しみやすい飲み物系ギフトです。",
+    "priceMin": 2200,
+    "priceMax": 3600,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "fathers_day",
+      "mothers_day"
+    ],
+    "interests": [
+      "coffee",
+      "food",
+      "home"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "自宅時間"
+    ],
+    "riskTags": [
+      "food_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "coffee_time",
+      "gourmet_share"
+    ],
+    "reasonTemplate": "好みが大きく割れにくく、日常に取り入れやすい飲み物ギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "カフェインや塩分の好みに配慮するとさらに安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_021",
+    "enabled": true
+  },
+  {
+    "id": "gift_022",
+    "name": "プレミアム スープギフト",
+    "description": "家でも職場でも楽しみやすい飲み物系ギフトです。",
+    "priceMin": 2900,
+    "priceMax": 4300,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "fathers_day",
+      "mothers_day"
+    ],
+    "interests": [
+      "coffee",
+      "food",
+      "home"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "自宅時間",
+      "特別感"
+    ],
+    "riskTags": [
+      "food_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "coffee_time",
+      "gourmet_share"
+    ],
+    "reasonTemplate": "好みが大きく割れにくく、日常に取り入れやすい飲み物ギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "カフェインや塩分の好みに配慮するとさらに安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_022",
+    "enabled": true
+  },
+  {
+    "id": "gift_023",
+    "name": "シーズナル スープギフト",
+    "description": "家でも職場でも楽しみやすい飲み物系ギフトです。",
+    "priceMin": 2600,
+    "priceMax": 4000,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "fathers_day",
+      "mothers_day"
+    ],
+    "interests": [
+      "coffee",
+      "food",
+      "home"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "自宅時間",
+      "季節感"
+    ],
+    "riskTags": [
+      "food_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "coffee_time",
+      "gourmet_share",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "好みが大きく割れにくく、日常に取り入れやすい飲み物ギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "カフェインや塩分の好みに配慮するとさらに安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_023",
+    "enabled": true
+  },
+  {
+    "id": "gift_024",
+    "name": "デイリー スープギフト",
+    "description": "家でも職場でも楽しみやすい飲み物系ギフトです。",
+    "priceMin": 1900,
+    "priceMax": 3300,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "farewell",
+      "fathers_day",
+      "mothers_day"
+    ],
+    "interests": [
+      "coffee",
+      "food",
+      "home"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "自宅時間",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "food_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "coffee_time",
+      "gourmet_share"
+    ],
+    "reasonTemplate": "好みが大きく割れにくく、日常に取り入れやすい飲み物ギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "カフェインや塩分の好みに配慮するとさらに安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_024",
+    "enabled": true
+  },
+  {
+    "id": "gift_025",
+    "name": "セレクト ハンドクリームセット",
+    "description": "美容意識の高い相手に贈りやすいセルフケアギフトです。",
+    "priceMin": 2500,
+    "priceMax": 4300,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "female",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "mothers_day"
+    ],
+    "interests": [
+      "beauty",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "華やか",
+      "消耗品",
+      "無難"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive",
+      "divisive_ng"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "beauty_trend"
+    ],
+    "reasonTemplate": "美容好きの相手に選びやすく、使うたびに気分が上がりやすいギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "香りや使用感の好みが分かれる場合があります。",
+    "affiliateUrl": "https://example.com/gifts/gift_025",
+    "enabled": true
+  },
+  {
+    "id": "gift_026",
+    "name": "プレミアム ハンドクリームセット",
+    "description": "美容意識の高い相手に贈りやすいセルフケアギフトです。",
+    "priceMin": 3200,
+    "priceMax": 5000,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "female",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "mothers_day"
+    ],
+    "interests": [
+      "beauty",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "華やか",
+      "消耗品",
+      "特別感"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive",
+      "divisive_ng"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "beauty_trend"
+    ],
+    "reasonTemplate": "美容好きの相手に選びやすく、使うたびに気分が上がりやすいギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "香りや使用感の好みが分かれる場合があります。",
+    "affiliateUrl": "https://example.com/gifts/gift_026",
+    "enabled": true
+  },
+  {
+    "id": "gift_027",
+    "name": "シーズナル ハンドクリームセット",
+    "description": "美容意識の高い相手に贈りやすいセルフケアギフトです。",
+    "priceMin": 2900,
+    "priceMax": 4700,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "female",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "mothers_day"
+    ],
+    "interests": [
+      "beauty",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "華やか",
+      "消耗品",
+      "季節感"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive",
+      "divisive_ng"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "beauty_trend",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "美容好きの相手に選びやすく、使うたびに気分が上がりやすいギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "香りや使用感の好みが分かれる場合があります。",
+    "affiliateUrl": "https://example.com/gifts/gift_027",
+    "enabled": true
+  },
+  {
+    "id": "gift_028",
+    "name": "デイリー ハンドクリームセット",
+    "description": "美容意識の高い相手に贈りやすいセルフケアギフトです。",
+    "priceMin": 2200,
+    "priceMax": 4000,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "female",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "mothers_day"
+    ],
+    "interests": [
+      "beauty",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "華やか",
+      "消耗品",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive",
+      "divisive_ng"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "beauty_trend"
+    ],
+    "reasonTemplate": "美容好きの相手に選びやすく、使うたびに気分が上がりやすいギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "香りや使用感の好みが分かれる場合があります。",
+    "affiliateUrl": "https://example.com/gifts/gift_028",
+    "enabled": true
+  },
+  {
+    "id": "gift_029",
+    "name": "セレクト リップケアセット",
+    "description": "美容意識の高い相手に贈りやすいセルフケアギフトです。",
+    "priceMin": 2500,
+    "priceMax": 4300,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "female",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "mothers_day"
+    ],
+    "interests": [
+      "beauty",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "華やか",
+      "消耗品",
+      "無難"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive",
+      "divisive_ng"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "beauty_trend"
+    ],
+    "reasonTemplate": "美容好きの相手に選びやすく、使うたびに気分が上がりやすいギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "香りや使用感の好みが分かれる場合があります。",
+    "affiliateUrl": "https://example.com/gifts/gift_029",
+    "enabled": true
+  },
+  {
+    "id": "gift_030",
+    "name": "プレミアム リップケアセット",
+    "description": "美容意識の高い相手に贈りやすいセルフケアギフトです。",
+    "priceMin": 3200,
+    "priceMax": 5000,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "female",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "mothers_day"
+    ],
+    "interests": [
+      "beauty",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "華やか",
+      "消耗品",
+      "特別感"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive",
+      "divisive_ng"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "beauty_trend"
+    ],
+    "reasonTemplate": "美容好きの相手に選びやすく、使うたびに気分が上がりやすいギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "香りや使用感の好みが分かれる場合があります。",
+    "affiliateUrl": "https://example.com/gifts/gift_030",
+    "enabled": true
+  },
+  {
+    "id": "gift_031",
+    "name": "シーズナル リップケアセット",
+    "description": "美容意識の高い相手に贈りやすいセルフケアギフトです。",
+    "priceMin": 2900,
+    "priceMax": 4700,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "female",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "mothers_day"
+    ],
+    "interests": [
+      "beauty",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "華やか",
+      "消耗品",
+      "季節感"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive",
+      "divisive_ng"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "beauty_trend",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "美容好きの相手に選びやすく、使うたびに気分が上がりやすいギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "香りや使用感の好みが分かれる場合があります。",
+    "affiliateUrl": "https://example.com/gifts/gift_031",
+    "enabled": true
+  },
+  {
+    "id": "gift_032",
+    "name": "デイリー リップケアセット",
+    "description": "美容意識の高い相手に贈りやすいセルフケアギフトです。",
+    "priceMin": 2200,
+    "priceMax": 4000,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "female",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "mothers_day"
+    ],
+    "interests": [
+      "beauty",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "華やか",
+      "消耗品",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive",
+      "divisive_ng"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "beauty_trend"
+    ],
+    "reasonTemplate": "美容好きの相手に選びやすく、使うたびに気分が上がりやすいギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "香りや使用感の好みが分かれる場合があります。",
+    "affiliateUrl": "https://example.com/gifts/gift_032",
+    "enabled": true
+  },
+  {
+    "id": "gift_033",
+    "name": "セレクト 入浴剤アソート",
+    "description": "美容意識の高い相手に贈りやすいセルフケアギフトです。",
+    "priceMin": 2500,
+    "priceMax": 4300,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "female",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "mothers_day"
+    ],
+    "interests": [
+      "beauty",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "華やか",
+      "消耗品",
+      "無難"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive",
+      "divisive_ng"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "beauty_trend"
+    ],
+    "reasonTemplate": "美容好きの相手に選びやすく、使うたびに気分が上がりやすいギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "香りや使用感の好みが分かれる場合があります。",
+    "affiliateUrl": "https://example.com/gifts/gift_033",
+    "enabled": true
+  },
+  {
+    "id": "gift_034",
+    "name": "プレミアム 入浴剤アソート",
+    "description": "美容意識の高い相手に贈りやすいセルフケアギフトです。",
+    "priceMin": 3200,
+    "priceMax": 5000,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "female",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "mothers_day"
+    ],
+    "interests": [
+      "beauty",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "華やか",
+      "消耗品",
+      "特別感"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive",
+      "divisive_ng"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "beauty_trend"
+    ],
+    "reasonTemplate": "美容好きの相手に選びやすく、使うたびに気分が上がりやすいギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "香りや使用感の好みが分かれる場合があります。",
+    "affiliateUrl": "https://example.com/gifts/gift_034",
+    "enabled": true
+  },
+  {
+    "id": "gift_035",
+    "name": "シーズナル 入浴剤アソート",
+    "description": "美容意識の高い相手に贈りやすいセルフケアギフトです。",
+    "priceMin": 2900,
+    "priceMax": 4700,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "female",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "mothers_day"
+    ],
+    "interests": [
+      "beauty",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "華やか",
+      "消耗品",
+      "季節感"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive",
+      "divisive_ng"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "beauty_trend",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "美容好きの相手に選びやすく、使うたびに気分が上がりやすいギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "香りや使用感の好みが分かれる場合があります。",
+    "affiliateUrl": "https://example.com/gifts/gift_035",
+    "enabled": true
+  },
+  {
+    "id": "gift_036",
+    "name": "デイリー 入浴剤アソート",
+    "description": "美容意識の高い相手に贈りやすいセルフケアギフトです。",
+    "priceMin": 2200,
+    "priceMax": 4000,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "female",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "mothers_day"
+    ],
+    "interests": [
+      "beauty",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "華やか",
+      "消耗品",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive",
+      "divisive_ng"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "beauty_trend"
+    ],
+    "reasonTemplate": "美容好きの相手に選びやすく、使うたびに気分が上がりやすいギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "香りや使用感の好みが分かれる場合があります。",
+    "affiliateUrl": "https://example.com/gifts/gift_036",
+    "enabled": true
+  },
+  {
+    "id": "gift_037",
+    "name": "セレクト 今治タオルセット",
+    "description": "暮らしの中で自然に使ってもらえる日用品ギフトです。",
+    "priceMin": 2000,
+    "priceMax": 3800,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "thanks",
+      "souvenir",
+      "farewell",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "home",
+      "misc"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "selfcare"
+    ],
+    "reasonTemplate": "失敗しにくく実生活で使いやすいので、お礼や手土産にも向いています。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "すでに似たものを持っていそうな相手には色味や素材で差をつけると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_037",
+    "enabled": true
+  },
+  {
+    "id": "gift_038",
+    "name": "プレミアム 今治タオルセット",
+    "description": "暮らしの中で自然に使ってもらえる日用品ギフトです。",
+    "priceMin": 2700,
+    "priceMax": 4500,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "thanks",
+      "souvenir",
+      "farewell",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "home",
+      "misc"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "特別感"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "selfcare"
+    ],
+    "reasonTemplate": "失敗しにくく実生活で使いやすいので、お礼や手土産にも向いています。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "すでに似たものを持っていそうな相手には色味や素材で差をつけると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_038",
+    "enabled": true
+  },
+  {
+    "id": "gift_039",
+    "name": "シーズナル 今治タオルセット",
+    "description": "暮らしの中で自然に使ってもらえる日用品ギフトです。",
+    "priceMin": 2400,
+    "priceMax": 4200,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "thanks",
+      "souvenir",
+      "farewell",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "home",
+      "misc"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "季節感"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "selfcare",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "失敗しにくく実生活で使いやすいので、お礼や手土産にも向いています。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "すでに似たものを持っていそうな相手には色味や素材で差をつけると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_039",
+    "enabled": true
+  },
+  {
+    "id": "gift_040",
+    "name": "デイリー 今治タオルセット",
+    "description": "暮らしの中で自然に使ってもらえる日用品ギフトです。",
+    "priceMin": 1700,
+    "priceMax": 3500,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "thanks",
+      "souvenir",
+      "farewell",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "home",
+      "misc"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "使いやすい"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "selfcare"
+    ],
+    "reasonTemplate": "失敗しにくく実生活で使いやすいので、お礼や手土産にも向いています。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "すでに似たものを持っていそうな相手には色味や素材で差をつけると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_040",
+    "enabled": true
+  },
+  {
+    "id": "gift_041",
+    "name": "セレクト エコ洗剤セット",
+    "description": "暮らしの中で自然に使ってもらえる日用品ギフトです。",
+    "priceMin": 2000,
+    "priceMax": 3800,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "thanks",
+      "souvenir",
+      "farewell",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "home",
+      "misc"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "selfcare"
+    ],
+    "reasonTemplate": "失敗しにくく実生活で使いやすいので、お礼や手土産にも向いています。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "すでに似たものを持っていそうな相手には色味や素材で差をつけると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_041",
+    "enabled": true
+  },
+  {
+    "id": "gift_042",
+    "name": "プレミアム エコ洗剤セット",
+    "description": "暮らしの中で自然に使ってもらえる日用品ギフトです。",
+    "priceMin": 2700,
+    "priceMax": 4500,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "thanks",
+      "souvenir",
+      "farewell",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "home",
+      "misc"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "特別感"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "selfcare"
+    ],
+    "reasonTemplate": "失敗しにくく実生活で使いやすいので、お礼や手土産にも向いています。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "すでに似たものを持っていそうな相手には色味や素材で差をつけると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_042",
+    "enabled": true
+  },
+  {
+    "id": "gift_043",
+    "name": "シーズナル エコ洗剤セット",
+    "description": "暮らしの中で自然に使ってもらえる日用品ギフトです。",
+    "priceMin": 2400,
+    "priceMax": 4200,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "thanks",
+      "souvenir",
+      "farewell",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "home",
+      "misc"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "季節感"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "selfcare",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "失敗しにくく実生活で使いやすいので、お礼や手土産にも向いています。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "すでに似たものを持っていそうな相手には色味や素材で差をつけると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_043",
+    "enabled": true
+  },
+  {
+    "id": "gift_044",
+    "name": "デイリー エコ洗剤セット",
+    "description": "暮らしの中で自然に使ってもらえる日用品ギフトです。",
+    "priceMin": 1700,
+    "priceMax": 3500,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "thanks",
+      "souvenir",
+      "farewell",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "home",
+      "misc"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "使いやすい"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "selfcare"
+    ],
+    "reasonTemplate": "失敗しにくく実生活で使いやすいので、お礼や手土産にも向いています。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "すでに似たものを持っていそうな相手には色味や素材で差をつけると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_044",
+    "enabled": true
+  },
+  {
+    "id": "gift_045",
+    "name": "セレクト キッチンクロスセット",
+    "description": "暮らしの中で自然に使ってもらえる日用品ギフトです。",
+    "priceMin": 2000,
+    "priceMax": 3800,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "thanks",
+      "souvenir",
+      "farewell",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "home",
+      "misc"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "selfcare"
+    ],
+    "reasonTemplate": "失敗しにくく実生活で使いやすいので、お礼や手土産にも向いています。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "すでに似たものを持っていそうな相手には色味や素材で差をつけると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_045",
+    "enabled": true
+  },
+  {
+    "id": "gift_046",
+    "name": "プレミアム キッチンクロスセット",
+    "description": "暮らしの中で自然に使ってもらえる日用品ギフトです。",
+    "priceMin": 2700,
+    "priceMax": 4500,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "thanks",
+      "souvenir",
+      "farewell",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "home",
+      "misc"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "特別感"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "selfcare"
+    ],
+    "reasonTemplate": "失敗しにくく実生活で使いやすいので、お礼や手土産にも向いています。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "すでに似たものを持っていそうな相手には色味や素材で差をつけると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_046",
+    "enabled": true
+  },
+  {
+    "id": "gift_047",
+    "name": "シーズナル キッチンクロスセット",
+    "description": "暮らしの中で自然に使ってもらえる日用品ギフトです。",
+    "priceMin": 2400,
+    "priceMax": 4200,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "thanks",
+      "souvenir",
+      "farewell",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "home",
+      "misc"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "季節感"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "selfcare",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "失敗しにくく実生活で使いやすいので、お礼や手土産にも向いています。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "すでに似たものを持っていそうな相手には色味や素材で差をつけると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_047",
+    "enabled": true
+  },
+  {
+    "id": "gift_048",
+    "name": "デイリー キッチンクロスセット",
+    "description": "暮らしの中で自然に使ってもらえる日用品ギフトです。",
+    "priceMin": 1700,
+    "priceMax": 3500,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "thanks",
+      "souvenir",
+      "farewell",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "home",
+      "misc"
+    ],
+    "tags": [
+      "無難",
+      "実用的",
+      "消耗品",
+      "使いやすい"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "selfcare"
+    ],
+    "reasonTemplate": "失敗しにくく実生活で使いやすいので、お礼や手土産にも向いています。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "すでに似たものを持っていそうな相手には色味や素材で差をつけると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_048",
+    "enabled": true
+  },
+  {
+    "id": "gift_049",
+    "name": "セレクト 保温マグ",
+    "description": "部屋で過ごす時間を心地よくする雑貨ギフトです。",
+    "priceMin": 2400,
+    "priceMax": 4200,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "misc",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "自宅時間",
+      "やさしい",
+      "無難"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "自宅で使いやすく、生活にそっとなじむ雑貨ギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "インテリアの好みが強い相手には色や香りに注意が必要です。",
+    "affiliateUrl": "https://example.com/gifts/gift_049",
+    "enabled": true
+  },
+  {
+    "id": "gift_050",
+    "name": "プレミアム 保温マグ",
+    "description": "部屋で過ごす時間を心地よくする雑貨ギフトです。",
+    "priceMin": 3100,
+    "priceMax": 4900,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "misc",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "自宅時間",
+      "やさしい",
+      "特別感"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "自宅で使いやすく、生活にそっとなじむ雑貨ギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "インテリアの好みが強い相手には色や香りに注意が必要です。",
+    "affiliateUrl": "https://example.com/gifts/gift_050",
+    "enabled": true
+  },
+  {
+    "id": "gift_051",
+    "name": "シーズナル 保温マグ",
+    "description": "部屋で過ごす時間を心地よくする雑貨ギフトです。",
+    "priceMin": 2800,
+    "priceMax": 4600,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "misc",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "自宅時間",
+      "やさしい",
+      "季節感"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "自宅で使いやすく、生活にそっとなじむ雑貨ギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "インテリアの好みが強い相手には色や香りに注意が必要です。",
+    "affiliateUrl": "https://example.com/gifts/gift_051",
+    "enabled": true
+  },
+  {
+    "id": "gift_052",
+    "name": "デイリー 保温マグ",
+    "description": "部屋で過ごす時間を心地よくする雑貨ギフトです。",
+    "priceMin": 2100,
+    "priceMax": 3900,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "misc",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "自宅時間",
+      "やさしい",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "自宅で使いやすく、生活にそっとなじむ雑貨ギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "インテリアの好みが強い相手には色や香りに注意が必要です。",
+    "affiliateUrl": "https://example.com/gifts/gift_052",
+    "enabled": true
+  },
+  {
+    "id": "gift_053",
+    "name": "セレクト アロマストーン",
+    "description": "部屋で過ごす時間を心地よくする雑貨ギフトです。",
+    "priceMin": 2400,
+    "priceMax": 4200,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "misc",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "自宅時間",
+      "やさしい",
+      "無難"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "自宅で使いやすく、生活にそっとなじむ雑貨ギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "インテリアの好みが強い相手には色や香りに注意が必要です。",
+    "affiliateUrl": "https://example.com/gifts/gift_053",
+    "enabled": true
+  },
+  {
+    "id": "gift_054",
+    "name": "プレミアム アロマストーン",
+    "description": "部屋で過ごす時間を心地よくする雑貨ギフトです。",
+    "priceMin": 3100,
+    "priceMax": 4900,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "misc",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "自宅時間",
+      "やさしい",
+      "特別感"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "自宅で使いやすく、生活にそっとなじむ雑貨ギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "インテリアの好みが強い相手には色や香りに注意が必要です。",
+    "affiliateUrl": "https://example.com/gifts/gift_054",
+    "enabled": true
+  },
+  {
+    "id": "gift_055",
+    "name": "シーズナル アロマストーン",
+    "description": "部屋で過ごす時間を心地よくする雑貨ギフトです。",
+    "priceMin": 2800,
+    "priceMax": 4600,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "misc",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "自宅時間",
+      "やさしい",
+      "季節感"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "自宅で使いやすく、生活にそっとなじむ雑貨ギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "インテリアの好みが強い相手には色や香りに注意が必要です。",
+    "affiliateUrl": "https://example.com/gifts/gift_055",
+    "enabled": true
+  },
+  {
+    "id": "gift_056",
+    "name": "デイリー アロマストーン",
+    "description": "部屋で過ごす時間を心地よくする雑貨ギフトです。",
+    "priceMin": 2100,
+    "priceMax": 3900,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "misc",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "自宅時間",
+      "やさしい",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "自宅で使いやすく、生活にそっとなじむ雑貨ギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "インテリアの好みが強い相手には色や香りに注意が必要です。",
+    "affiliateUrl": "https://example.com/gifts/gift_056",
+    "enabled": true
+  },
+  {
+    "id": "gift_057",
+    "name": "セレクト ブランケット",
+    "description": "部屋で過ごす時間を心地よくする雑貨ギフトです。",
+    "priceMin": 2400,
+    "priceMax": 4200,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "misc",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "自宅時間",
+      "やさしい",
+      "無難"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "自宅で使いやすく、生活にそっとなじむ雑貨ギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "インテリアの好みが強い相手には色や香りに注意が必要です。",
+    "affiliateUrl": "https://example.com/gifts/gift_057",
+    "enabled": true
+  },
+  {
+    "id": "gift_058",
+    "name": "プレミアム ブランケット",
+    "description": "部屋で過ごす時間を心地よくする雑貨ギフトです。",
+    "priceMin": 3100,
+    "priceMax": 4900,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "misc",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "自宅時間",
+      "やさしい",
+      "特別感"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "自宅で使いやすく、生活にそっとなじむ雑貨ギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "インテリアの好みが強い相手には色や香りに注意が必要です。",
+    "affiliateUrl": "https://example.com/gifts/gift_058",
+    "enabled": true
+  },
+  {
+    "id": "gift_059",
+    "name": "シーズナル ブランケット",
+    "description": "部屋で過ごす時間を心地よくする雑貨ギフトです。",
+    "priceMin": 2800,
+    "priceMax": 4600,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "misc",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "自宅時間",
+      "やさしい",
+      "季節感"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "自宅で使いやすく、生活にそっとなじむ雑貨ギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "インテリアの好みが強い相手には色や香りに注意が必要です。",
+    "affiliateUrl": "https://example.com/gifts/gift_059",
+    "enabled": true
+  },
+  {
+    "id": "gift_060",
+    "name": "デイリー ブランケット",
+    "description": "部屋で過ごす時間を心地よくする雑貨ギフトです。",
+    "priceMin": 2100,
+    "priceMax": 3900,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "misc",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "自宅時間",
+      "やさしい",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "fragrance_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all",
+      "winter"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "自宅で使いやすく、生活にそっとなじむ雑貨ギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "インテリアの好みが強い相手には色や香りに注意が必要です。",
+    "affiliateUrl": "https://example.com/gifts/gift_060",
+    "enabled": true
+  },
+  {
+    "id": "gift_061",
+    "name": "セレクト 上質ノートセット",
+    "description": "仕事や勉強で役立つ文房具ギフトです。",
+    "priceMin": 2100,
+    "priceMax": 4100,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "stationery",
+      "work"
+    ],
+    "tags": [
+      "実用的",
+      "仕事向け",
+      "無難"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "desk_setup",
+      "work_style"
+    ],
+    "reasonTemplate": "使用シーンが分かりやすく、実用性を重視したいときに選びやすいギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "すでにこだわりの文具を持つ相手にはデザイン性の高いものを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_061",
+    "enabled": true
+  },
+  {
+    "id": "gift_062",
+    "name": "プレミアム 上質ノートセット",
+    "description": "仕事や勉強で役立つ文房具ギフトです。",
+    "priceMin": 2800,
+    "priceMax": 4800,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "stationery",
+      "work"
+    ],
+    "tags": [
+      "実用的",
+      "仕事向け",
+      "無難",
+      "特別感"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "desk_setup",
+      "work_style"
+    ],
+    "reasonTemplate": "使用シーンが分かりやすく、実用性を重視したいときに選びやすいギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "すでにこだわりの文具を持つ相手にはデザイン性の高いものを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_062",
+    "enabled": true
+  },
+  {
+    "id": "gift_063",
+    "name": "シーズナル 上質ノートセット",
+    "description": "仕事や勉強で役立つ文房具ギフトです。",
+    "priceMin": 2500,
+    "priceMax": 4500,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "stationery",
+      "work"
+    ],
+    "tags": [
+      "実用的",
+      "仕事向け",
+      "無難",
+      "季節感"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "desk_setup",
+      "work_style",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "使用シーンが分かりやすく、実用性を重視したいときに選びやすいギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "すでにこだわりの文具を持つ相手にはデザイン性の高いものを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_063",
+    "enabled": true
+  },
+  {
+    "id": "gift_064",
+    "name": "デイリー 上質ノートセット",
+    "description": "仕事や勉強で役立つ文房具ギフトです。",
+    "priceMin": 1800,
+    "priceMax": 3800,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "stationery",
+      "work"
+    ],
+    "tags": [
+      "実用的",
+      "仕事向け",
+      "無難",
+      "使いやすい"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "desk_setup",
+      "work_style"
+    ],
+    "reasonTemplate": "使用シーンが分かりやすく、実用性を重視したいときに選びやすいギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "すでにこだわりの文具を持つ相手にはデザイン性の高いものを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_064",
+    "enabled": true
+  },
+  {
+    "id": "gift_065",
+    "name": "セレクト ボールペンセット",
+    "description": "仕事や勉強で役立つ文房具ギフトです。",
+    "priceMin": 2100,
+    "priceMax": 4100,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "stationery",
+      "work"
+    ],
+    "tags": [
+      "実用的",
+      "仕事向け",
+      "無難"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "desk_setup",
+      "work_style"
+    ],
+    "reasonTemplate": "使用シーンが分かりやすく、実用性を重視したいときに選びやすいギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "すでにこだわりの文具を持つ相手にはデザイン性の高いものを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_065",
+    "enabled": true
+  },
+  {
+    "id": "gift_066",
+    "name": "プレミアム ボールペンセット",
+    "description": "仕事や勉強で役立つ文房具ギフトです。",
+    "priceMin": 2800,
+    "priceMax": 4800,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "stationery",
+      "work"
+    ],
+    "tags": [
+      "実用的",
+      "仕事向け",
+      "無難",
+      "特別感"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "desk_setup",
+      "work_style"
+    ],
+    "reasonTemplate": "使用シーンが分かりやすく、実用性を重視したいときに選びやすいギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "すでにこだわりの文具を持つ相手にはデザイン性の高いものを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_066",
+    "enabled": true
+  },
+  {
+    "id": "gift_067",
+    "name": "シーズナル ボールペンセット",
+    "description": "仕事や勉強で役立つ文房具ギフトです。",
+    "priceMin": 2500,
+    "priceMax": 4500,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "stationery",
+      "work"
+    ],
+    "tags": [
+      "実用的",
+      "仕事向け",
+      "無難",
+      "季節感"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "desk_setup",
+      "work_style",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "使用シーンが分かりやすく、実用性を重視したいときに選びやすいギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "すでにこだわりの文具を持つ相手にはデザイン性の高いものを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_067",
+    "enabled": true
+  },
+  {
+    "id": "gift_068",
+    "name": "デイリー ボールペンセット",
+    "description": "仕事や勉強で役立つ文房具ギフトです。",
+    "priceMin": 1800,
+    "priceMax": 3800,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "stationery",
+      "work"
+    ],
+    "tags": [
+      "実用的",
+      "仕事向け",
+      "無難",
+      "使いやすい"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "desk_setup",
+      "work_style"
+    ],
+    "reasonTemplate": "使用シーンが分かりやすく、実用性を重視したいときに選びやすいギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "すでにこだわりの文具を持つ相手にはデザイン性の高いものを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_068",
+    "enabled": true
+  },
+  {
+    "id": "gift_069",
+    "name": "セレクト デスクオーガナイザー",
+    "description": "仕事や勉強で役立つ文房具ギフトです。",
+    "priceMin": 2100,
+    "priceMax": 4100,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "stationery",
+      "work"
+    ],
+    "tags": [
+      "実用的",
+      "仕事向け",
+      "無難"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "desk_setup",
+      "work_style"
+    ],
+    "reasonTemplate": "使用シーンが分かりやすく、実用性を重視したいときに選びやすいギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "すでにこだわりの文具を持つ相手にはデザイン性の高いものを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_069",
+    "enabled": true
+  },
+  {
+    "id": "gift_070",
+    "name": "プレミアム デスクオーガナイザー",
+    "description": "仕事や勉強で役立つ文房具ギフトです。",
+    "priceMin": 2800,
+    "priceMax": 4800,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "stationery",
+      "work"
+    ],
+    "tags": [
+      "実用的",
+      "仕事向け",
+      "無難",
+      "特別感"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "desk_setup",
+      "work_style"
+    ],
+    "reasonTemplate": "使用シーンが分かりやすく、実用性を重視したいときに選びやすいギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "すでにこだわりの文具を持つ相手にはデザイン性の高いものを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_070",
+    "enabled": true
+  },
+  {
+    "id": "gift_071",
+    "name": "シーズナル デスクオーガナイザー",
+    "description": "仕事や勉強で役立つ文房具ギフトです。",
+    "priceMin": 2500,
+    "priceMax": 4500,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "stationery",
+      "work"
+    ],
+    "tags": [
+      "実用的",
+      "仕事向け",
+      "無難",
+      "季節感"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "desk_setup",
+      "work_style",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "使用シーンが分かりやすく、実用性を重視したいときに選びやすいギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "すでにこだわりの文具を持つ相手にはデザイン性の高いものを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_071",
+    "enabled": true
+  },
+  {
+    "id": "gift_072",
+    "name": "デイリー デスクオーガナイザー",
+    "description": "仕事や勉強で役立つ文房具ギフトです。",
+    "priceMin": 1800,
+    "priceMax": 3800,
+    "recipientTypes": [
+      "friend",
+      "coworker",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "farewell",
+      "christmas"
+    ],
+    "interests": [
+      "stationery",
+      "work"
+    ],
+    "tags": [
+      "実用的",
+      "仕事向け",
+      "無難",
+      "使いやすい"
+    ],
+    "riskTags": [],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "desk_setup",
+      "work_style"
+    ],
+    "reasonTemplate": "使用シーンが分かりやすく、実用性を重視したいときに選びやすいギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "すでにこだわりの文具を持つ相手にはデザイン性の高いものを選ぶと安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_072",
+    "enabled": true
+  },
+  {
+    "id": "gift_073",
+    "name": "セレクト レザーカードケース",
+    "description": "男性向けにまとめやすいきれいめ小物ギフトです。",
+    "priceMin": 3200,
+    "priceMax": 5200,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "male",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "farewell",
+      "christmas",
+      "fathers_day"
+    ],
+    "interests": [
+      "work",
+      "misc"
+    ],
+    "tags": [
+      "実用的",
+      "特別感",
+      "仕事向け",
+      "無難"
+    ],
+    "riskTags": [
+      "size_needed_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "work_style",
+      "desk_setup"
+    ],
+    "reasonTemplate": "きちんと感があり、ビジネスや外出シーンで使いやすいギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "色や質感の好みが出やすいので、定番色を選ぶと外しにくくなります。",
+    "affiliateUrl": "https://example.com/gifts/gift_073",
+    "enabled": true
+  },
+  {
+    "id": "gift_074",
+    "name": "プレミアム レザーカードケース",
+    "description": "男性向けにまとめやすいきれいめ小物ギフトです。",
+    "priceMin": 3900,
+    "priceMax": 5900,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "male",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "farewell",
+      "christmas",
+      "fathers_day"
+    ],
+    "interests": [
+      "work",
+      "misc"
+    ],
+    "tags": [
+      "実用的",
+      "特別感",
+      "仕事向け"
+    ],
+    "riskTags": [
+      "size_needed_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "work_style",
+      "desk_setup"
+    ],
+    "reasonTemplate": "きちんと感があり、ビジネスや外出シーンで使いやすいギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "色や質感の好みが出やすいので、定番色を選ぶと外しにくくなります。",
+    "affiliateUrl": "https://example.com/gifts/gift_074",
+    "enabled": true
+  },
+  {
+    "id": "gift_075",
+    "name": "シーズナル レザーカードケース",
+    "description": "男性向けにまとめやすいきれいめ小物ギフトです。",
+    "priceMin": 3600,
+    "priceMax": 5600,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "male",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "farewell",
+      "christmas",
+      "fathers_day"
+    ],
+    "interests": [
+      "work",
+      "misc"
+    ],
+    "tags": [
+      "実用的",
+      "特別感",
+      "仕事向け",
+      "季節感"
+    ],
+    "riskTags": [
+      "size_needed_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "work_style",
+      "desk_setup",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "きちんと感があり、ビジネスや外出シーンで使いやすいギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "色や質感の好みが出やすいので、定番色を選ぶと外しにくくなります。",
+    "affiliateUrl": "https://example.com/gifts/gift_075",
+    "enabled": true
+  },
+  {
+    "id": "gift_076",
+    "name": "デイリー レザーカードケース",
+    "description": "男性向けにまとめやすいきれいめ小物ギフトです。",
+    "priceMin": 2900,
+    "priceMax": 4900,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "male",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "farewell",
+      "christmas",
+      "fathers_day"
+    ],
+    "interests": [
+      "work",
+      "misc"
+    ],
+    "tags": [
+      "実用的",
+      "特別感",
+      "仕事向け",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "size_needed_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "work_style",
+      "desk_setup"
+    ],
+    "reasonTemplate": "きちんと感があり、ビジネスや外出シーンで使いやすいギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "色や質感の好みが出やすいので、定番色を選ぶと外しにくくなります。",
+    "affiliateUrl": "https://example.com/gifts/gift_076",
+    "enabled": true
+  },
+  {
+    "id": "gift_077",
+    "name": "セレクト ネクタイギフト",
+    "description": "男性向けにまとめやすいきれいめ小物ギフトです。",
+    "priceMin": 3200,
+    "priceMax": 5200,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "male",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "farewell",
+      "christmas",
+      "fathers_day"
+    ],
+    "interests": [
+      "work",
+      "misc"
+    ],
+    "tags": [
+      "実用的",
+      "特別感",
+      "仕事向け",
+      "無難"
+    ],
+    "riskTags": [
+      "size_needed_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "work_style",
+      "desk_setup"
+    ],
+    "reasonTemplate": "きちんと感があり、ビジネスや外出シーンで使いやすいギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "色や質感の好みが出やすいので、定番色を選ぶと外しにくくなります。",
+    "affiliateUrl": "https://example.com/gifts/gift_077",
+    "enabled": true
+  },
+  {
+    "id": "gift_078",
+    "name": "プレミアム ネクタイギフト",
+    "description": "男性向けにまとめやすいきれいめ小物ギフトです。",
+    "priceMin": 3900,
+    "priceMax": 5900,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "male",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "farewell",
+      "christmas",
+      "fathers_day"
+    ],
+    "interests": [
+      "work",
+      "misc"
+    ],
+    "tags": [
+      "実用的",
+      "特別感",
+      "仕事向け"
+    ],
+    "riskTags": [
+      "size_needed_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "work_style",
+      "desk_setup"
+    ],
+    "reasonTemplate": "きちんと感があり、ビジネスや外出シーンで使いやすいギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "色や質感の好みが出やすいので、定番色を選ぶと外しにくくなります。",
+    "affiliateUrl": "https://example.com/gifts/gift_078",
+    "enabled": true
+  },
+  {
+    "id": "gift_079",
+    "name": "シーズナル ネクタイギフト",
+    "description": "男性向けにまとめやすいきれいめ小物ギフトです。",
+    "priceMin": 3600,
+    "priceMax": 5600,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "male",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "farewell",
+      "christmas",
+      "fathers_day"
+    ],
+    "interests": [
+      "work",
+      "misc"
+    ],
+    "tags": [
+      "実用的",
+      "特別感",
+      "仕事向け",
+      "季節感"
+    ],
+    "riskTags": [
+      "size_needed_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "work_style",
+      "desk_setup",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "きちんと感があり、ビジネスや外出シーンで使いやすいギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "色や質感の好みが出やすいので、定番色を選ぶと外しにくくなります。",
+    "affiliateUrl": "https://example.com/gifts/gift_079",
+    "enabled": true
+  },
+  {
+    "id": "gift_080",
+    "name": "デイリー ネクタイギフト",
+    "description": "男性向けにまとめやすいきれいめ小物ギフトです。",
+    "priceMin": 2900,
+    "priceMax": 4900,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "male",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "farewell",
+      "christmas",
+      "fathers_day"
+    ],
+    "interests": [
+      "work",
+      "misc"
+    ],
+    "tags": [
+      "実用的",
+      "特別感",
+      "仕事向け",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "size_needed_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "work_style",
+      "desk_setup"
+    ],
+    "reasonTemplate": "きちんと感があり、ビジネスや外出シーンで使いやすいギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "色や質感の好みが出やすいので、定番色を選ぶと外しにくくなります。",
+    "affiliateUrl": "https://example.com/gifts/gift_080",
+    "enabled": true
+  },
+  {
+    "id": "gift_081",
+    "name": "セレクト グルーミングセット",
+    "description": "男性向けにまとめやすいきれいめ小物ギフトです。",
+    "priceMin": 3200,
+    "priceMax": 5200,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "male",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "farewell",
+      "christmas",
+      "fathers_day"
+    ],
+    "interests": [
+      "work",
+      "misc"
+    ],
+    "tags": [
+      "実用的",
+      "特別感",
+      "仕事向け",
+      "無難"
+    ],
+    "riskTags": [
+      "size_needed_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "work_style",
+      "desk_setup"
+    ],
+    "reasonTemplate": "きちんと感があり、ビジネスや外出シーンで使いやすいギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "色や質感の好みが出やすいので、定番色を選ぶと外しにくくなります。",
+    "affiliateUrl": "https://example.com/gifts/gift_081",
+    "enabled": true
+  },
+  {
+    "id": "gift_082",
+    "name": "プレミアム グルーミングセット",
+    "description": "男性向けにまとめやすいきれいめ小物ギフトです。",
+    "priceMin": 3900,
+    "priceMax": 5900,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "male",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "farewell",
+      "christmas",
+      "fathers_day"
+    ],
+    "interests": [
+      "work",
+      "misc"
+    ],
+    "tags": [
+      "実用的",
+      "特別感",
+      "仕事向け"
+    ],
+    "riskTags": [
+      "size_needed_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "work_style",
+      "desk_setup"
+    ],
+    "reasonTemplate": "きちんと感があり、ビジネスや外出シーンで使いやすいギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "色や質感の好みが出やすいので、定番色を選ぶと外しにくくなります。",
+    "affiliateUrl": "https://example.com/gifts/gift_082",
+    "enabled": true
+  },
+  {
+    "id": "gift_083",
+    "name": "シーズナル グルーミングセット",
+    "description": "男性向けにまとめやすいきれいめ小物ギフトです。",
+    "priceMin": 3600,
+    "priceMax": 5600,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "male",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "farewell",
+      "christmas",
+      "fathers_day"
+    ],
+    "interests": [
+      "work",
+      "misc"
+    ],
+    "tags": [
+      "実用的",
+      "特別感",
+      "仕事向け",
+      "季節感"
+    ],
+    "riskTags": [
+      "size_needed_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "work_style",
+      "desk_setup",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "きちんと感があり、ビジネスや外出シーンで使いやすいギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "色や質感の好みが出やすいので、定番色を選ぶと外しにくくなります。",
+    "affiliateUrl": "https://example.com/gifts/gift_083",
+    "enabled": true
+  },
+  {
+    "id": "gift_084",
+    "name": "デイリー グルーミングセット",
+    "description": "男性向けにまとめやすいきれいめ小物ギフトです。",
+    "priceMin": 2900,
+    "priceMax": 4900,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "parent"
+    ],
+    "genders": [
+      "male",
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "farewell",
+      "christmas",
+      "fathers_day"
+    ],
+    "interests": [
+      "work",
+      "misc"
+    ],
+    "tags": [
+      "実用的",
+      "特別感",
+      "仕事向け",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "size_needed_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "work_style",
+      "desk_setup"
+    ],
+    "reasonTemplate": "きちんと感があり、ビジネスや外出シーンで使いやすいギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "色や質感の好みが出やすいので、定番色を選ぶと外しにくくなります。",
+    "affiliateUrl": "https://example.com/gifts/gift_084",
+    "enabled": true
+  },
+  {
+    "id": "gift_085",
+    "name": "セレクト モバイルバッテリー",
+    "description": "ガジェット好きに刺さりやすい家電小物ギフトです。",
+    "priceMin": 3300,
+    "priceMax": 5500,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "gadget",
+      "work",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "今っぽい",
+      "仕事向け",
+      "無難"
+    ],
+    "riskTags": [
+      "heavy_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "desk_setup",
+      "work_style"
+    ],
+    "reasonTemplate": "日常でも仕事でも使える場面があり、トレンド感も出しやすいギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "既に似た機器を持っている可能性があるため、用途が被らないか確認できると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_085",
+    "enabled": true
+  },
+  {
+    "id": "gift_086",
+    "name": "プレミアム モバイルバッテリー",
+    "description": "ガジェット好きに刺さりやすい家電小物ギフトです。",
+    "priceMin": 4000,
+    "priceMax": 6200,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "gadget",
+      "work",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "今っぽい",
+      "仕事向け",
+      "特別感"
+    ],
+    "riskTags": [
+      "heavy_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "desk_setup",
+      "work_style"
+    ],
+    "reasonTemplate": "日常でも仕事でも使える場面があり、トレンド感も出しやすいギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "既に似た機器を持っている可能性があるため、用途が被らないか確認できると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_086",
+    "enabled": true
+  },
+  {
+    "id": "gift_087",
+    "name": "シーズナル モバイルバッテリー",
+    "description": "ガジェット好きに刺さりやすい家電小物ギフトです。",
+    "priceMin": 3700,
+    "priceMax": 5900,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "gadget",
+      "work",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "今っぽい",
+      "仕事向け",
+      "季節感"
+    ],
+    "riskTags": [
+      "heavy_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "desk_setup",
+      "work_style",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "日常でも仕事でも使える場面があり、トレンド感も出しやすいギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "既に似た機器を持っている可能性があるため、用途が被らないか確認できると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_087",
+    "enabled": true
+  },
+  {
+    "id": "gift_088",
+    "name": "デイリー モバイルバッテリー",
+    "description": "ガジェット好きに刺さりやすい家電小物ギフトです。",
+    "priceMin": 3000,
+    "priceMax": 5200,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "gadget",
+      "work",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "今っぽい",
+      "仕事向け",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "heavy_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "desk_setup",
+      "work_style"
+    ],
+    "reasonTemplate": "日常でも仕事でも使える場面があり、トレンド感も出しやすいギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "既に似た機器を持っている可能性があるため、用途が被らないか確認できると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_088",
+    "enabled": true
+  },
+  {
+    "id": "gift_089",
+    "name": "セレクト デスク加湿器",
+    "description": "ガジェット好きに刺さりやすい家電小物ギフトです。",
+    "priceMin": 3300,
+    "priceMax": 5500,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "gadget",
+      "work",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "今っぽい",
+      "仕事向け",
+      "無難"
+    ],
+    "riskTags": [
+      "heavy_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "desk_setup",
+      "work_style"
+    ],
+    "reasonTemplate": "日常でも仕事でも使える場面があり、トレンド感も出しやすいギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "既に似た機器を持っている可能性があるため、用途が被らないか確認できると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_089",
+    "enabled": true
+  },
+  {
+    "id": "gift_090",
+    "name": "プレミアム デスク加湿器",
+    "description": "ガジェット好きに刺さりやすい家電小物ギフトです。",
+    "priceMin": 4000,
+    "priceMax": 6200,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "gadget",
+      "work",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "今っぽい",
+      "仕事向け",
+      "特別感"
+    ],
+    "riskTags": [
+      "heavy_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "desk_setup",
+      "work_style"
+    ],
+    "reasonTemplate": "日常でも仕事でも使える場面があり、トレンド感も出しやすいギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "既に似た機器を持っている可能性があるため、用途が被らないか確認できると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_090",
+    "enabled": true
+  },
+  {
+    "id": "gift_091",
+    "name": "シーズナル デスク加湿器",
+    "description": "ガジェット好きに刺さりやすい家電小物ギフトです。",
+    "priceMin": 3700,
+    "priceMax": 5900,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "gadget",
+      "work",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "今っぽい",
+      "仕事向け",
+      "季節感"
+    ],
+    "riskTags": [
+      "heavy_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "desk_setup",
+      "work_style",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "日常でも仕事でも使える場面があり、トレンド感も出しやすいギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "既に似た機器を持っている可能性があるため、用途が被らないか確認できると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_091",
+    "enabled": true
+  },
+  {
+    "id": "gift_092",
+    "name": "デイリー デスク加湿器",
+    "description": "ガジェット好きに刺さりやすい家電小物ギフトです。",
+    "priceMin": 3000,
+    "priceMax": 5200,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "gadget",
+      "work",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "今っぽい",
+      "仕事向け",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "heavy_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "desk_setup",
+      "work_style"
+    ],
+    "reasonTemplate": "日常でも仕事でも使える場面があり、トレンド感も出しやすいギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "既に似た機器を持っている可能性があるため、用途が被らないか確認できると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_092",
+    "enabled": true
+  },
+  {
+    "id": "gift_093",
+    "name": "セレクト ワイヤレススピーカー",
+    "description": "ガジェット好きに刺さりやすい家電小物ギフトです。",
+    "priceMin": 3300,
+    "priceMax": 5500,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "gadget",
+      "work",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "今っぽい",
+      "仕事向け",
+      "無難"
+    ],
+    "riskTags": [
+      "heavy_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "desk_setup",
+      "work_style"
+    ],
+    "reasonTemplate": "日常でも仕事でも使える場面があり、トレンド感も出しやすいギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "既に似た機器を持っている可能性があるため、用途が被らないか確認できると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_093",
+    "enabled": true
+  },
+  {
+    "id": "gift_094",
+    "name": "プレミアム ワイヤレススピーカー",
+    "description": "ガジェット好きに刺さりやすい家電小物ギフトです。",
+    "priceMin": 4000,
+    "priceMax": 6200,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "gadget",
+      "work",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "今っぽい",
+      "仕事向け",
+      "特別感"
+    ],
+    "riskTags": [
+      "heavy_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "desk_setup",
+      "work_style"
+    ],
+    "reasonTemplate": "日常でも仕事でも使える場面があり、トレンド感も出しやすいギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "既に似た機器を持っている可能性があるため、用途が被らないか確認できると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_094",
+    "enabled": true
+  },
+  {
+    "id": "gift_095",
+    "name": "シーズナル ワイヤレススピーカー",
+    "description": "ガジェット好きに刺さりやすい家電小物ギフトです。",
+    "priceMin": 3700,
+    "priceMax": 5900,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "gadget",
+      "work",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "今っぽい",
+      "仕事向け",
+      "季節感"
+    ],
+    "riskTags": [
+      "heavy_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "desk_setup",
+      "work_style",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "日常でも仕事でも使える場面があり、トレンド感も出しやすいギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "既に似た機器を持っている可能性があるため、用途が被らないか確認できると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_095",
+    "enabled": true
+  },
+  {
+    "id": "gift_096",
+    "name": "デイリー ワイヤレススピーカー",
+    "description": "ガジェット好きに刺さりやすい家電小物ギフトです。",
+    "priceMin": 3000,
+    "priceMax": 5200,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "coworker",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "teens",
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "farewell"
+    ],
+    "interests": [
+      "gadget",
+      "work",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "今っぽい",
+      "仕事向け",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "heavy_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "smart_living",
+      "desk_setup",
+      "work_style"
+    ],
+    "reasonTemplate": "日常でも仕事でも使える場面があり、トレンド感も出しやすいギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "既に似た機器を持っている可能性があるため、用途が被らないか確認できると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_096",
+    "enabled": true
+  },
+  {
+    "id": "gift_097",
+    "name": "セレクト カフェチケット",
+    "description": "物ではなく時間を贈れる体験系ギフトです。",
+    "priceMin": 3500,
+    "priceMax": 6000,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "misc",
+      "home",
+      "beauty"
+    ],
+    "tags": [
+      "特別感",
+      "思い出に残る",
+      "会話が生まれる",
+      "無難",
+      "実用的"
+    ],
+    "riskTags": [
+      "divisive_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "思い出に残りやすく、少し特別感を出したいときに向いています。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "日程調整が必要になるため、忙しい相手には使いやすさを確認すると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_097",
+    "enabled": true
+  },
+  {
+    "id": "gift_098",
+    "name": "プレミアム カフェチケット",
+    "description": "物ではなく時間を贈れる体験系ギフトです。",
+    "priceMin": 4200,
+    "priceMax": 6700,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "misc",
+      "home",
+      "beauty"
+    ],
+    "tags": [
+      "特別感",
+      "思い出に残る",
+      "会話が生まれる"
+    ],
+    "riskTags": [
+      "divisive_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "思い出に残りやすく、少し特別感を出したいときに向いています。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "日程調整が必要になるため、忙しい相手には使いやすさを確認すると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_098",
+    "enabled": true
+  },
+  {
+    "id": "gift_099",
+    "name": "シーズナル カフェチケット",
+    "description": "物ではなく時間を贈れる体験系ギフトです。",
+    "priceMin": 3900,
+    "priceMax": 6400,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "misc",
+      "home",
+      "beauty"
+    ],
+    "tags": [
+      "特別感",
+      "思い出に残る",
+      "会話が生まれる",
+      "季節感"
+    ],
+    "riskTags": [
+      "divisive_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "思い出に残りやすく、少し特別感を出したいときに向いています。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "日程調整が必要になるため、忙しい相手には使いやすさを確認すると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_099",
+    "enabled": true
+  },
+  {
+    "id": "gift_100",
+    "name": "デイリー カフェチケット",
+    "description": "物ではなく時間を贈れる体験系ギフトです。",
+    "priceMin": 3200,
+    "priceMax": 5700,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "misc",
+      "home",
+      "beauty"
+    ],
+    "tags": [
+      "特別感",
+      "思い出に残る",
+      "会話が生まれる",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "divisive_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "思い出に残りやすく、少し特別感を出したいときに向いています。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "日程調整が必要になるため、忙しい相手には使いやすさを確認すると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_100",
+    "enabled": true
+  },
+  {
+    "id": "gift_101",
+    "name": "セレクト スパ体験ギフト",
+    "description": "物ではなく時間を贈れる体験系ギフトです。",
+    "priceMin": 3500,
+    "priceMax": 6000,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "misc",
+      "home",
+      "beauty"
+    ],
+    "tags": [
+      "特別感",
+      "思い出に残る",
+      "会話が生まれる",
+      "無難",
+      "実用的"
+    ],
+    "riskTags": [
+      "divisive_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "思い出に残りやすく、少し特別感を出したいときに向いています。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "日程調整が必要になるため、忙しい相手には使いやすさを確認すると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_101",
+    "enabled": true
+  },
+  {
+    "id": "gift_102",
+    "name": "プレミアム スパ体験ギフト",
+    "description": "物ではなく時間を贈れる体験系ギフトです。",
+    "priceMin": 4200,
+    "priceMax": 6700,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "misc",
+      "home",
+      "beauty"
+    ],
+    "tags": [
+      "特別感",
+      "思い出に残る",
+      "会話が生まれる"
+    ],
+    "riskTags": [
+      "divisive_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "思い出に残りやすく、少し特別感を出したいときに向いています。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "日程調整が必要になるため、忙しい相手には使いやすさを確認すると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_102",
+    "enabled": true
+  },
+  {
+    "id": "gift_103",
+    "name": "シーズナル スパ体験ギフト",
+    "description": "物ではなく時間を贈れる体験系ギフトです。",
+    "priceMin": 3900,
+    "priceMax": 6400,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "misc",
+      "home",
+      "beauty"
+    ],
+    "tags": [
+      "特別感",
+      "思い出に残る",
+      "会話が生まれる",
+      "季節感"
+    ],
+    "riskTags": [
+      "divisive_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "思い出に残りやすく、少し特別感を出したいときに向いています。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "日程調整が必要になるため、忙しい相手には使いやすさを確認すると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_103",
+    "enabled": true
+  },
+  {
+    "id": "gift_104",
+    "name": "デイリー スパ体験ギフト",
+    "description": "物ではなく時間を贈れる体験系ギフトです。",
+    "priceMin": 3200,
+    "priceMax": 5700,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "misc",
+      "home",
+      "beauty"
+    ],
+    "tags": [
+      "特別感",
+      "思い出に残る",
+      "会話が生まれる",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "divisive_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "思い出に残りやすく、少し特別感を出したいときに向いています。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "日程調整が必要になるため、忙しい相手には使いやすさを確認すると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_104",
+    "enabled": true
+  },
+  {
+    "id": "gift_105",
+    "name": "セレクト フラワーワークショップ券",
+    "description": "物ではなく時間を贈れる体験系ギフトです。",
+    "priceMin": 3500,
+    "priceMax": 6000,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "misc",
+      "home",
+      "beauty"
+    ],
+    "tags": [
+      "特別感",
+      "思い出に残る",
+      "会話が生まれる",
+      "無難",
+      "実用的"
+    ],
+    "riskTags": [
+      "divisive_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "思い出に残りやすく、少し特別感を出したいときに向いています。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "日程調整が必要になるため、忙しい相手には使いやすさを確認すると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_105",
+    "enabled": true
+  },
+  {
+    "id": "gift_106",
+    "name": "プレミアム フラワーワークショップ券",
+    "description": "物ではなく時間を贈れる体験系ギフトです。",
+    "priceMin": 4200,
+    "priceMax": 6700,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "misc",
+      "home",
+      "beauty"
+    ],
+    "tags": [
+      "特別感",
+      "思い出に残る",
+      "会話が生まれる"
+    ],
+    "riskTags": [
+      "divisive_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "思い出に残りやすく、少し特別感を出したいときに向いています。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "日程調整が必要になるため、忙しい相手には使いやすさを確認すると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_106",
+    "enabled": true
+  },
+  {
+    "id": "gift_107",
+    "name": "シーズナル フラワーワークショップ券",
+    "description": "物ではなく時間を贈れる体験系ギフトです。",
+    "priceMin": 3900,
+    "priceMax": 6400,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "misc",
+      "home",
+      "beauty"
+    ],
+    "tags": [
+      "特別感",
+      "思い出に残る",
+      "会話が生まれる",
+      "季節感"
+    ],
+    "riskTags": [
+      "divisive_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "思い出に残りやすく、少し特別感を出したいときに向いています。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "日程調整が必要になるため、忙しい相手には使いやすさを確認すると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_107",
+    "enabled": true
+  },
+  {
+    "id": "gift_108",
+    "name": "デイリー フラワーワークショップ券",
+    "description": "物ではなく時間を贈れる体験系ギフトです。",
+    "priceMin": 3200,
+    "priceMax": 5700,
+    "recipientTypes": [
+      "partner",
+      "friend",
+      "parent",
+      "other"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s",
+      "50plus"
+    ],
+    "occasions": [
+      "birthday",
+      "anniversary",
+      "christmas",
+      "mothers_day",
+      "fathers_day"
+    ],
+    "interests": [
+      "misc",
+      "home",
+      "beauty"
+    ],
+    "tags": [
+      "特別感",
+      "思い出に残る",
+      "会話が生まれる",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "divisive_ng",
+      "divisive"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "selfcare",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "思い出に残りやすく、少し特別感を出したいときに向いています。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "日程調整が必要になるため、忙しい相手には使いやすさを確認すると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_108",
+    "enabled": true
+  },
+  {
+    "id": "gift_109",
+    "name": "セレクト ベビーブランケット",
+    "description": "子育て中の家庭で使いやすいベビー向けギフトです。",
+    "priceMin": 2600,
+    "priceMax": 4800,
+    "recipientTypes": [
+      "parent",
+      "other",
+      "friend"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "christmas"
+    ],
+    "interests": [
+      "parenting",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "やさしい",
+      "消耗品",
+      "無難"
+    ],
+    "riskTags": [
+      "size_needed_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "baby_care",
+      "selfcare"
+    ],
+    "reasonTemplate": "育児中の負担を少し軽くしやすく、実用性を感じてもらいやすいギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "月齢や好みによって使える時期が変わるため、相手の状況に合わせると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_109",
+    "enabled": true
+  },
+  {
+    "id": "gift_110",
+    "name": "プレミアム ベビーブランケット",
+    "description": "子育て中の家庭で使いやすいベビー向けギフトです。",
+    "priceMin": 3300,
+    "priceMax": 5500,
+    "recipientTypes": [
+      "parent",
+      "other",
+      "friend"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "christmas"
+    ],
+    "interests": [
+      "parenting",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "やさしい",
+      "消耗品",
+      "特別感"
+    ],
+    "riskTags": [
+      "size_needed_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "baby_care",
+      "selfcare"
+    ],
+    "reasonTemplate": "育児中の負担を少し軽くしやすく、実用性を感じてもらいやすいギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "月齢や好みによって使える時期が変わるため、相手の状況に合わせると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_110",
+    "enabled": true
+  },
+  {
+    "id": "gift_111",
+    "name": "シーズナル ベビーブランケット",
+    "description": "子育て中の家庭で使いやすいベビー向けギフトです。",
+    "priceMin": 3000,
+    "priceMax": 5200,
+    "recipientTypes": [
+      "parent",
+      "other",
+      "friend"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "christmas"
+    ],
+    "interests": [
+      "parenting",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "やさしい",
+      "消耗品",
+      "季節感"
+    ],
+    "riskTags": [
+      "size_needed_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "baby_care",
+      "selfcare",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "育児中の負担を少し軽くしやすく、実用性を感じてもらいやすいギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "月齢や好みによって使える時期が変わるため、相手の状況に合わせると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_111",
+    "enabled": true
+  },
+  {
+    "id": "gift_112",
+    "name": "デイリー ベビーブランケット",
+    "description": "子育て中の家庭で使いやすいベビー向けギフトです。",
+    "priceMin": 2300,
+    "priceMax": 4500,
+    "recipientTypes": [
+      "parent",
+      "other",
+      "friend"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "christmas"
+    ],
+    "interests": [
+      "parenting",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "やさしい",
+      "消耗品",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "size_needed_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "baby_care",
+      "selfcare"
+    ],
+    "reasonTemplate": "育児中の負担を少し軽くしやすく、実用性を感じてもらいやすいギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "月齢や好みによって使える時期が変わるため、相手の状況に合わせると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_112",
+    "enabled": true
+  },
+  {
+    "id": "gift_113",
+    "name": "セレクト スタイセット",
+    "description": "子育て中の家庭で使いやすいベビー向けギフトです。",
+    "priceMin": 2600,
+    "priceMax": 4800,
+    "recipientTypes": [
+      "parent",
+      "other",
+      "friend"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "christmas"
+    ],
+    "interests": [
+      "parenting",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "やさしい",
+      "消耗品",
+      "無難"
+    ],
+    "riskTags": [
+      "size_needed_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "baby_care",
+      "selfcare"
+    ],
+    "reasonTemplate": "育児中の負担を少し軽くしやすく、実用性を感じてもらいやすいギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "月齢や好みによって使える時期が変わるため、相手の状況に合わせると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_113",
+    "enabled": true
+  },
+  {
+    "id": "gift_114",
+    "name": "プレミアム スタイセット",
+    "description": "子育て中の家庭で使いやすいベビー向けギフトです。",
+    "priceMin": 3300,
+    "priceMax": 5500,
+    "recipientTypes": [
+      "parent",
+      "other",
+      "friend"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "christmas"
+    ],
+    "interests": [
+      "parenting",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "やさしい",
+      "消耗品",
+      "特別感"
+    ],
+    "riskTags": [
+      "size_needed_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "baby_care",
+      "selfcare"
+    ],
+    "reasonTemplate": "育児中の負担を少し軽くしやすく、実用性を感じてもらいやすいギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "月齢や好みによって使える時期が変わるため、相手の状況に合わせると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_114",
+    "enabled": true
+  },
+  {
+    "id": "gift_115",
+    "name": "シーズナル スタイセット",
+    "description": "子育て中の家庭で使いやすいベビー向けギフトです。",
+    "priceMin": 3000,
+    "priceMax": 5200,
+    "recipientTypes": [
+      "parent",
+      "other",
+      "friend"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "christmas"
+    ],
+    "interests": [
+      "parenting",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "やさしい",
+      "消耗品",
+      "季節感"
+    ],
+    "riskTags": [
+      "size_needed_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "baby_care",
+      "selfcare",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "育児中の負担を少し軽くしやすく、実用性を感じてもらいやすいギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "月齢や好みによって使える時期が変わるため、相手の状況に合わせると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_115",
+    "enabled": true
+  },
+  {
+    "id": "gift_116",
+    "name": "デイリー スタイセット",
+    "description": "子育て中の家庭で使いやすいベビー向けギフトです。",
+    "priceMin": 2300,
+    "priceMax": 4500,
+    "recipientTypes": [
+      "parent",
+      "other",
+      "friend"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "christmas"
+    ],
+    "interests": [
+      "parenting",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "やさしい",
+      "消耗品",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "size_needed_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "baby_care",
+      "selfcare"
+    ],
+    "reasonTemplate": "育児中の負担を少し軽くしやすく、実用性を感じてもらいやすいギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "月齢や好みによって使える時期が変わるため、相手の状況に合わせると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_116",
+    "enabled": true
+  },
+  {
+    "id": "gift_117",
+    "name": "セレクト 離乳食食器セット",
+    "description": "子育て中の家庭で使いやすいベビー向けギフトです。",
+    "priceMin": 2600,
+    "priceMax": 4800,
+    "recipientTypes": [
+      "parent",
+      "other",
+      "friend"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "christmas"
+    ],
+    "interests": [
+      "parenting",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "やさしい",
+      "消耗品",
+      "無難"
+    ],
+    "riskTags": [
+      "size_needed_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "baby_care",
+      "selfcare"
+    ],
+    "reasonTemplate": "育児中の負担を少し軽くしやすく、実用性を感じてもらいやすいギフトです。 セレクトらしい上品さもあります。",
+    "cautionTemplate": "月齢や好みによって使える時期が変わるため、相手の状況に合わせると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_117",
+    "enabled": true
+  },
+  {
+    "id": "gift_118",
+    "name": "プレミアム 離乳食食器セット",
+    "description": "子育て中の家庭で使いやすいベビー向けギフトです。",
+    "priceMin": 3300,
+    "priceMax": 5500,
+    "recipientTypes": [
+      "parent",
+      "other",
+      "friend"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "christmas"
+    ],
+    "interests": [
+      "parenting",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "やさしい",
+      "消耗品",
+      "特別感"
+    ],
+    "riskTags": [
+      "size_needed_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "baby_care",
+      "selfcare"
+    ],
+    "reasonTemplate": "育児中の負担を少し軽くしやすく、実用性を感じてもらいやすいギフトです。 プレミアムらしい上品さもあります。",
+    "cautionTemplate": "月齢や好みによって使える時期が変わるため、相手の状況に合わせると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_118",
+    "enabled": true
+  },
+  {
+    "id": "gift_119",
+    "name": "シーズナル 離乳食食器セット",
+    "description": "子育て中の家庭で使いやすいベビー向けギフトです。",
+    "priceMin": 3000,
+    "priceMax": 5200,
+    "recipientTypes": [
+      "parent",
+      "other",
+      "friend"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "christmas"
+    ],
+    "interests": [
+      "parenting",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "やさしい",
+      "消耗品",
+      "季節感"
+    ],
+    "riskTags": [
+      "size_needed_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "baby_care",
+      "selfcare",
+      "seasonal_sakura"
+    ],
+    "reasonTemplate": "育児中の負担を少し軽くしやすく、実用性を感じてもらいやすいギフトです。 シーズナルらしい上品さもあります。",
+    "cautionTemplate": "月齢や好みによって使える時期が変わるため、相手の状況に合わせると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_119",
+    "enabled": true
+  },
+  {
+    "id": "gift_120",
+    "name": "デイリー 離乳食食器セット",
+    "description": "子育て中の家庭で使いやすいベビー向けギフトです。",
+    "priceMin": 2300,
+    "priceMax": 4500,
+    "recipientTypes": [
+      "parent",
+      "other",
+      "friend"
+    ],
+    "genders": [
+      "any"
+    ],
+    "ages": [
+      "20s",
+      "30s",
+      "40s"
+    ],
+    "occasions": [
+      "birthday",
+      "thanks",
+      "souvenir",
+      "christmas"
+    ],
+    "interests": [
+      "parenting",
+      "home"
+    ],
+    "tags": [
+      "実用的",
+      "やさしい",
+      "消耗品",
+      "使いやすい"
+    ],
+    "riskTags": [
+      "size_needed_ng"
+    ],
+    "seasonality": [
+      "all"
+    ],
+    "trendKeywords": [
+      "baby_care",
+      "selfcare"
+    ],
+    "reasonTemplate": "育児中の負担を少し軽くしやすく、実用性を感じてもらいやすいギフトです。 デイリーらしい上品さもあります。",
+    "cautionTemplate": "月齢や好みによって使える時期が変わるため、相手の状況に合わせると安心です。",
+    "affiliateUrl": "https://example.com/gifts/gift_120",
+    "enabled": true
+  }
+]

@@ -1,0 +1,13 @@
+.next
+node_modules
+coverage
+.env.local
+dist
+
+# ローカルツール・キャッシュ（リポジトリに含めない）
+.home/
+.tooling/
+
+# ログ
+*.log
+.codex*.log

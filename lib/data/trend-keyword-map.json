@@ -1,0 +1,72 @@
+[
+  {
+    "keyword": "selfcare",
+    "mappedTags": ["実用的", "消耗品"],
+    "mappedInterests": ["beauty", "home"],
+    "scoreBoost": 12,
+    "source": "manual"
+  },
+  {
+    "keyword": "desk_setup",
+    "mappedTags": ["実用的", "仕事向け"],
+    "mappedInterests": ["stationery", "work", "gadget"],
+    "scoreBoost": 15,
+    "source": "manual"
+  },
+  {
+    "keyword": "coffee_time",
+    "mappedTags": ["無難", "自宅時間"],
+    "mappedInterests": ["coffee", "home"],
+    "scoreBoost": 10,
+    "source": "manual"
+  },
+  {
+    "keyword": "local_sweets",
+    "mappedTags": ["手土産向け", "消耗品"],
+    "mappedInterests": ["food"],
+    "scoreBoost": 8,
+    "source": "manual"
+  },
+  {
+    "keyword": "beauty_trend",
+    "mappedTags": ["華やか", "消耗品"],
+    "mappedInterests": ["beauty"],
+    "scoreBoost": 11,
+    "source": "manual"
+  },
+  {
+    "keyword": "smart_living",
+    "mappedTags": ["実用的", "自宅時間"],
+    "mappedInterests": ["gadget", "home"],
+    "scoreBoost": 13,
+    "source": "manual"
+  },
+  {
+    "keyword": "baby_care",
+    "mappedTags": ["実用的", "やさしい"],
+    "mappedInterests": ["parenting"],
+    "scoreBoost": 11,
+    "source": "manual"
+  },
+  {
+    "keyword": "gourmet_share",
+    "mappedTags": ["手土産向け", "会話が生まれる"],
+    "mappedInterests": ["food", "alcohol"],
+    "scoreBoost": 10,
+    "source": "manual"
+  },
+  {
+    "keyword": "work_style",
+    "mappedTags": ["仕事向け", "実用的"],
+    "mappedInterests": ["work", "stationery"],
+    "scoreBoost": 9,
+    "source": "manual"
+  },
+  {
+    "keyword": "seasonal_sakura",
+    "mappedTags": ["華やか", "春限定"],
+    "mappedInterests": ["misc", "food"],
+    "scoreBoost": 7,
+    "source": "manual"
+  }
+]
